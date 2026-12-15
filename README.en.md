@@ -1,8 +1,7 @@
 # iOS Location Spoofer
 
 **English** · [中文](README.md)
-
-Use the HTTPS-decryption (MITM) feature of a proxy app to trick Apple's location service — and therefore Apple Maps — into placing your iPhone anywhere in the world.
+**⚠️ The MITM location-spoofing vulnerability used by this module has been patched by Apple; it no longer works on any iOS version. This repo is unmaintained and the documentation below is kept for archival only.**
 
 > 📖 **New here?** The step-by-step walkthrough is Chinese-only for now → [使用教程.md](使用教程.md) (install, configure, verify, and troubleshooting).
 
